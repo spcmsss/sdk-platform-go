@@ -1,0 +1,25 @@
+# 二进制文件
+*.exe
+*.exe~
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# 测试文件
+*.out
+coverage.out
+coverage.html
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go
+go.sum
+vendor/
+dist/
